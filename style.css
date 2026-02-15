@@ -251,6 +251,7 @@ body.dark-mode .logo-text {
     border-radius: 16px;
     box-shadow: none;
     border: 1px solid var(--border-color);
+    border: #000000;
 }
 
 body.dark-mode .chat-area {

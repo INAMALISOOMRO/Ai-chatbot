@@ -1,8 +1,9 @@
 const CONFIG = {
-    apiKey: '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',
+    apiKey: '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',
     apiUrl: 'https://openrouter.ai/api/v1/chat/completions',
     model: 'openai/gpt-3.5-turbo'
 };
+
 
 
 // Get DOM elements
